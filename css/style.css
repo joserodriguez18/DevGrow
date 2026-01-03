@@ -1,0 +1,219 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+html{
+    scroll-behavior: smooth
+}
+h2{
+    font-size: 2rem;
+    padding: 5rem 0 2rem 0;
+    text-align: center;
+}
+.container-fluid{
+  width: 100%;
+  padding: 0px 40px;
+  display: grid;
+  grid-template-rows: repeat(1, 1fr);
+  grid-template-columns: repeat(1, 1fr);
+  gap: 20px;
+}
+.container{
+  width: 80%;
+}
+
+.header{
+    position:sticky;
+    top:0;
+    background-color: beige;
+    z-index: 1;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+}
+.navbar a{
+    text-decoration: none;
+    font-weight: bold;
+    color: #000;
+}
+.navbar #logo{
+    padding: 20px;
+}
+.navbar #toogle-menu{
+    padding: 20px;
+}
+.menu{
+    display: none;
+    align-items: center;
+    flex-direction: column;
+    list-style: none;
+}
+.section{
+    width: 100%;
+}
+.principal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: #fff;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url(/assets/img/principal.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    height: 100vh;
+    opacity: .9;
+    gap: 50px;
+}
+.principal h1{
+    font-size: 3rem;
+    padding: 10px;
+}
+.principal p{
+    font-size: 1.5rem;
+    padding: 10px;
+    text-align: center;
+}
+
+.principal .btn-principal{
+    color: #fff;
+    font-size: 2rem;
+    border: 1px solid #fff;
+    padding: 20px;
+    border-radius: 50%;
+}
+
+.services{
+  position: relative;
+  padding-bottom: 2rem;
+}
+
+.services::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 10%;           /* centra el 80% */
+  width: 80%;
+  height: 1px;
+  background-color: gray;
+}
+
+.card {
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+
+.card-header img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-header h3 {
+  font-size: 1.2rem;
+  padding: 1rem;
+  color: #333;
+}
+
+
+.card-content {
+  padding: 0 1rem 1rem;
+}
+
+.card-content p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.4;
+}
+
+
+.card-footer {
+  padding: 1rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+
+.btn {
+  text-decoration: none;
+  background-color: #2563eb;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #1e40af;
+}
+
+/* ==================================== */
+.sign-up{
+  display: flex;
+  justify-content: center;;
+  align-items: center;
+  flex-direction: column;
+  padding-bottom: 2rem;
+}
+.register-form {
+  width: 100%;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.register-form h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.register-form label {
+  display: block;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.register-form input {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.register-form input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.register-form button {
+  width: 100%;
+  margin-top: 1.5rem;
+  padding: 0.6rem;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.register-form button:hover {
+  background-color: #1e40af;
+}
